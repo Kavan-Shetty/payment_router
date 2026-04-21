@@ -151,12 +151,3 @@ All attempts are recorded in the `attempts` table. The routing decision trace is
 ## Idempotency
 
 Every request requires an `idempotency_key`. Duplicate keys return the original transaction immediately without creating a new attempt.
-
-## Nice Next Upgrades
-
-- Merchant-specific routing rules (per-merchant weight overrides)
-- A/B routing strategy experiments (canary traffic splits)
-- Fraud risk signal in scoring (velocity checks, bin analysis)
-- Cost cap enforcement per merchant and payment method
-- Webhook delivery simulation
-- Prometheus metrics export
