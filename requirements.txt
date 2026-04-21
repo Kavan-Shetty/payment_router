@@ -1,0 +1,11 @@
+# Payment Gateway Router — Dependencies
+# Zero external runtime dependencies. Pure Python 3.9+ stdlib only.
+#
+# Optional dev/test tools (install if available):
+#   pip install pytest pytest-asyncio httpx rich fastapi uvicorn
+#
+# The system runs fully without any of the above.
+# Built-in modules used:
+#   sqlite3, json, uuid, random, time, threading,
+#   http.server, urllib.parse, statistics, collections,
+#   dataclasses, enum, typing, datetime, unittest, logging
